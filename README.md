@@ -1,6 +1,6 @@
 # Feedback Lab
 
-**[Copy the coding assistant starter](START_HERE.md)** to plan a controlled upgrade from multilingual E5 small and XGBoost. It describes proposed experiments, not completed results.
+**[Copy the coding assistant starter](START_HERE.md)** to build a standalone tool calling classifier with lexical retrieval, replacing E5 and XGBoost. It describes proposed experiments, not completed results.
 
 ## Offline attribution Sankey
 
