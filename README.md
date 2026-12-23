@@ -1,5 +1,24 @@
 # Feedback Lab
 
+**[Copy the coding assistant starter](START_HERE.md)** to plan a controlled upgrade from multilingual E5 small and XGBoost. It describes proposed experiments, not completed results.
+
+## Offline attribution Sankey
+
+Use Python 3.10 or newer in a virtual environment named `.venv`. Activate it first.
+
+```sh
+python -m pip install -r requirements.txt
+python -m unittest test_sankey
+python sankey.py synthetic.csv
+python sankey.py local/reviews.csv --out local/real
+```
+
+Open `local/audit/sankey.html` for the synthetic demo or `local/real/sankey.html` for your own CSV. Plotly is embedded. Keep reports local. `audit.json` contains full path counts and per pattern label distributions, ties, top share and Shannon entropy in bits. Zero entropy means one observed label, not necessarily reliable attribution. Check sample size.
+
+Match the UTF8 headers in [synthetic.csv](synthetic.csv). Supply one row per annotation. Repeated annotations count repeatedly. Use unique label IDs for ambiguous names. Blank activity fields and null, none, n/a, nan or [] mean missing. The chart counts activity presence, not venue names. Use `--phrases local/phrases.txt` to replace the default generic list with one phrase per line. Matching is normalized and exact. Hover percentages are conditional on the immediate source node. After flows merge, consult the JSON for the original pattern. This is a diagnostic, not a production routing rule.
+
+## Retrieval benchmark
+
 Retrieve eight labeled reviews with BM25, then ask Qwen for distinct category and sentiment pairs. No gradient updates in this configuration. Start with [the exact restaurant prompt](prompts/restaurant.txt), [request builder](classify.py) and [findings](FINDINGS.md).
 
 ## Run locally

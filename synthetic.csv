@@ -1,0 +1,13 @@
+comment,stay,dining,gaming,area,department,subcategory
+Good,,Cafe A,,Dining,Cafe,General
+Great,,Cafe A,,Dining,Cafe,General
+好,,Cafe B,,Dining,Restaurant,Service
+Good,Hotel A,,,Rooms,Front desk,General
+Good,,,Hall A,Leisure,Floor,General
+Good,Hotel B,Cafe A,,Rooms,Front desk,Service
+Good,Hotel B,Cafe A,,Dining,Cafe,Service
+Good,Hotel B,,Hall A,Rooms,Housekeeping,General
+Good,,Cafe A,Hall A,Dining,Cafe,General
+Good,Hotel A,Cafe A,Hall A,Leisure,Floor,General
+Good,,,,,,
+Good breakfast,,Cafe B,,Dining,Restaurant,Quality
