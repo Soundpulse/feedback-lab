@@ -1,0 +1,1 @@
+Resolve one disputed attribute. Match annotation conventions in examples. Entity, polarity, target and opinion are fixed. Decide which of the two attributes is best for this evaluation only. Do not infer an unmentioned defect. GENERAL means an overall judgment without a specific property. Examples are balanced, not frequency representative.
