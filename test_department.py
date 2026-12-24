@@ -7,7 +7,7 @@ class Policy(unittest.TestCase):
              'R2': ('Lodging', 'Rooms', 'Condition', 'Cleanliness')}
     review = 'The waiter was lovely but the bed was dirty.'
 
-    def decide(self, pid='R2', owner='Cafe', confirmed=None, offered=None, quote='bed was dirty'):
+    def decide(self, pid: str | None='R2', owner: str | None='Cafe', confirmed=None, offered=None, quote='bed was dirty'):
         issue = dict(issue_id='b', sentiment='negative', path_id=pid, evidence=quote)
         return resolve(self.review, owner, issue, self.paths,
                        self.paths if offered is None else offered, confirmed_owner=confirmed)
