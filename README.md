@@ -1,6 +1,6 @@
 # Feedback Lab
 
-**[Copy the coding assistant starter](START_HERE.md)** to build a standalone tool calling classifier with lexical retrieval, replacing E5 and XGBoost. It describes proposed experiments, not completed results.
+**[Copy the JupyterLab prompt](START_HERE.md)** for an inference only experiment. It specifies inputs, expected outputs, public results and untested assumptions. No fine tuning.
 
 [Department override](DEPARTMENT.md) includes a runnable validation example. [Benchmark notes](FINDINGS.md) explain why the first pass uses one call and when to test escalation.
 
