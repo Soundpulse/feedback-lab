@@ -2,6 +2,8 @@
 
 **[Copy the coding assistant starter](START_HERE.md)** to build a standalone tool calling classifier with lexical retrieval, replacing E5 and XGBoost. It describes proposed experiments, not completed results.
 
+[Department override](DEPARTMENT.md) includes a runnable validation example. [Benchmark notes](FINDINGS.md) explain why the first pass uses one call and when to test escalation.
+
 ## Offline attribution Sankey
 
 Use Python 3.10 or newer in a virtual environment named `.venv`. Activate it first.

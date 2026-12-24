@@ -1,5 +1,15 @@
 # Experiment notes
 
+## What to port first
+
+Use a single call with eight retrieved demonstrations as the control. The studies below score category and sentiment pairs, not full paths. [Department override](DEPARTMENT.md) is a proposed policy, not a measured improvement.
+
+* Mixed Restaurant and Laptop, 200 reviews. Single call scored 64.58% micro F1 at 2.25 s median. Fixed segmentation then classification scored 60.31% with 12 truncated responses, 62.52% after retrying those with more tokens. Adaptive lookup scored 65.01% at 8.31 s and 3.29 times the tokens. The paired 95% interval for its gain ran from minus 3.16 to plus 4.03 points. Test selective escalation rather than assuming more calls help.
+* Restaurant, 583 reviews. In a matched rerun, names alone scored 81.70%, the original short hints 81.76%, and generated descriptions for all labels 81.44%. The earlier 81.14% is a separate run. Full descriptions added 202 input tokens. Keep definitions available for ambiguous cases.
+* Unseen categories. Rotate three groups of four labels. Remove every training row touching the held group. Score only held labels across all 583 reviews per group. Names scored 80.17% pooled micro F1 versus 80.66% with descriptions (macro 68.08% versus 69.03%). The paired 95% interval for the micro gain ran from minus 1.54 to plus 2.49 points. This is not evidence for unseen department combinations. Test unseen legal paths separately while retaining examples of their components.
+* Multilingual pilot. 480 bank rows, 150 queries, evenly split between English and generated Mandarin and Cantonese variants. Native BM25 with English words and Chinese characters and bigrams scored 77.17%. English retrieval via translation scored 78.47%. Reciprocal rank fusion of both top 50 lists with constant 60 scored 76.84%. All used original language text for classification. Translation raised gold pair coverage in eight examples from 78.26% to 83.15%, but the F1 gain was uncertain (95% interval minus 2.30 to plus 5.00 points). Reuse existing translations if available. Validate on naturally authored text before paying for another call.
+
+
 ## Restaurant ACOS
 
 Category Sentiment Pair Extraction (CSPE) counts each distinct pair once within each review. Micro F1 is twice the number of matched pairs divided by predicted plus gold pairs, summed across reviews. It does not measure exact opinion spans or department ownership.
