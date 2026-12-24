@@ -1,5 +1,7 @@
 # Feedback Lab
 
+**[Copy the Python implementation guide into GPT](PYTHON_GUIDE.md)** if you already have a working environment. This is the additive functions only route. The notebook prompt below is separate.
+
 **[Copy the JupyterLab prompt](START_HERE.md)** for an inference only experiment. It specifies inputs, expected outputs, public results and untested assumptions. No fine tuning.
 
 [Department override](DEPARTMENT.md) includes a runnable validation example. [Benchmark notes](FINDINGS.md) explain why the first pass uses one call and when to test escalation.
