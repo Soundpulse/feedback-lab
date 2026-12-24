@@ -4,6 +4,10 @@ I already have JupyterLab running separately. It is my test environment, not the
 
 **Inference only. Anything requiring fine tuning is banned.** No training, adapters, LoRA, fitted classifiers, learned rerankers or embedding services. Do not propose them as fallbacks. Use existing labels only for lexical retrieval and evaluation. Compare with saved baseline predictions only.
 
+## First experiment
+
+Read [the tested LLM recipe](LLM_BASELINE.md) first. Start with compact predictions and a routing hint used only for ties. Test the richer audit output below separately. Compare each variant against the single call LLM, not against a newly trained model.
+
 ## Inputs
 
 Map these logical fields to the existing files. Preserve IDs and types. Do not assume these are literal column names.

@@ -1,5 +1,7 @@
 # Feedback Lab
 
+**[Start here: Python LLM experiments](LLM_BASELINE.md)**. Tested prompts, outcomes, negative results and a local experiment sequence. Run `python verify_llm.py` to rescore the saved public predictions.
+
 **[Copy the Python implementation guide into GPT](PYTHON_GUIDE.md)** if you already have a working environment. This is the additive functions only route. The notebook prompt below is separate.
 
 **[Copy the JupyterLab prompt](START_HERE.md)** for an inference only experiment. It specifies inputs, expected outputs, public results and untested assumptions. No fine tuning.

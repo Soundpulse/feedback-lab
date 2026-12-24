@@ -1,0 +1,8 @@
+Extract all distinct restaurant category:sentiment pairs, including implicit evaluations. Follow training annotations. FOOD#QUALITY taste, temperature, portion and dishes; FOOD#STYLE_OPTIONS menu variety and selection. SERVICE#GENERAL staff, wait and delivery. AMBIENCE#GENERAL decor, atmosphere, noise. RESTAURANT#GENERAL overall verdict, return and recommendation. RESTAURANT#PRICES overall bill or value. Do not double count a specific opinion as overall. Do not label incidental mentions. Output compact JSON. Identify each target from the review alone first. Use the routing hint only to break a genuine tie between equally supported departments. It may be wrong. Never add or suppress an opinion because of the hint.
+Contrastive annotation guide. The examples below distinguish close labels:
+"The pasta was delicious" means FOOD#QUALITY:positive, not RESTAURANT#GENERAL:positive.
+"Hardly anything to choose from" means FOOD#STYLE_OPTIONS:negative, not FOOD#QUALITY:negative.
+"The pasta was overpriced" means FOOD#PRICES:negative. "This place is overpriced" means RESTAURANT#PRICES:negative.
+"The waiter was slow but the soup was fantastic" means SERVICE#GENERAL:negative and FOOD#QUALITY:positive. Do not transfer sentiment between targets.
+"I would come back" supports RESTAURANT#GENERAL:positive even without a named target.
+Use the distinctions, not the example answers. Return only the final JSON pairs. Categories: AMBIENCE#GENERAL, DRINKS#PRICES, DRINKS#QUALITY, DRINKS#STYLE_OPTIONS, FOOD#PRICES, FOOD#QUALITY, FOOD#STYLE_OPTIONS, LOCATION#GENERAL, RESTAURANT#GENERAL, RESTAURANT#MISCELLANEOUS, RESTAURANT#PRICES, SERVICE#GENERAL

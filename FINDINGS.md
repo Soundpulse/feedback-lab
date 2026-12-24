@@ -1,5 +1,7 @@
 # Experiment notes
 
+See [the later Python experiments](LLM_BASELINE.md) for the compact output baseline, selective retries, sentiment isolation and offline verification.
+
 ## What to port first
 
 Use a single call with eight retrieved demonstrations as the control. The studies below score category and sentiment pairs, not full paths. [Department override](DEPARTMENT.md) is a proposed policy, not a measured improvement.
